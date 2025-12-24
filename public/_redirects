@@ -1,0 +1,8 @@
+# Cloudflare Pages Redirects
+
+# Single Page Application (SPA) routing
+# All routes should serve index.html
+/*    /index.html   200
+
+# 404 fallback
+/404  /index.html   404

@@ -1,0 +1,15 @@
+name = "kolhapur-property-deals"
+compatibility_date = "2024-01-01"
+
+# Pages Project Configuration
+pages_build_output_dir = "dist"
+
+[build]
+command = "npm run build"
+
+[build.upload]
+format = "service-worker"
+
+# Environment variables (optional)
+# [env.production]
+# VITE_GOOGLE_SHEET_ID = "1VevrSbXngeU4bciCW7nP8cI2lUSXknwefwXUsFDHI9E"
